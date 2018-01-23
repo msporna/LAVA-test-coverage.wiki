@@ -17,6 +17,8 @@ self.REGEX_LIST=[
 "INJECT_MODE": [set this to 1]
 ```
 
+**If you are working with example then copy contents of example's config.json into src/config.json.**
+
 3. start TECO server from /dashboard by executing the following command manually:
 ```
 python instrument_server.py
