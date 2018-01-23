@@ -23,6 +23,7 @@ self.REGEX_LIST=[
 "INSTRUMENTER_INSTANTIATE_FILE": [path to the angular main file]
 "INJECT_MODE": [set this to 0]
 ```
+**If you are working with example then copy contents of example's config.json into src/config.json.**
 
 3. start TECO server from /dashboard by executing the following command manually:
 ```
