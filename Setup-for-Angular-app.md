@@ -27,7 +27,7 @@ or if you are on Windows you can simply run:
 ```
 run_api_windows.bat
 ```
-4. from your terminal run `python instrument2.py` and pass config.json path as command line argument
+4.  go to /src and from your terminal run `python instrument2.py` and pass config.json path as command line argument so the command becomes: `python instrument2.py config.json`
 5. you should get couple of '200's in the output console before it finishes
 6. check your project's files, should be appended by instrumentation code 
 7. your app's source folder should have instrument.js (and index.html should be referencing it) file and teco_code_coverage folder
