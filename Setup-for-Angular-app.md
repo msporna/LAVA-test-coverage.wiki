@@ -34,8 +34,7 @@ run_api_windows.bat
 -open it and find 'apps/assets' list in that json
 -add 2 entries to the list: "teco_test_coverage","instrument.js"
 -save the file
-8. compile your .ts code
-9. copy instrument.js to output folder (dist) of your compliation
+9. compile your .ts code by running `npm run build`
 10. READ ONLY IF YOU SKIPPED STEP 8:manually copy instrument.js and teco_test_coverage folder to the dist folder created during compilation
 11. deploy dist 
 
