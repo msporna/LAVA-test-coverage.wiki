@@ -1,1 +1,1 @@
-Welcome to the TECO-code-coverage wiki!
+Welcome to the wiki! Please use table of contents to view the topics you are interested in.
