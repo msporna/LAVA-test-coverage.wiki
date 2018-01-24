@@ -13,6 +13,7 @@ self.REGEX_LIST=[
             r'[\w]+.[\w]+[\s]*=[\s]*function[\s]+\([\w\s,]*\)[\s]*{']
             ]
 ```
+![](https://github.com/msporna/TECO-code-coverage/blob/master/docs/screenshots/python/python_gif2.gif)
 
 2. open src/config.json and update fields listed below:
 ```
@@ -25,6 +26,10 @@ self.REGEX_LIST=[
 ```
 **If you are working with example then copy contents of example's config.json into src/config.json.**
 
+**All paths must be absolute**
+
+![](https://github.com/msporna/TECO-code-coverage/blob/master/docs/screenshots/python/python_gif3.gif)
+
 3. start TECO server from /dashboard by executing the following command manually:
 ```
 python instrument_server.py
@@ -34,6 +39,9 @@ or if you are on Windows you can simply run:
 run_api_windows.bat
 ```
 4. go to /src and from your terminal run `python instrument2.py` and pass config.json path as command line argument so the command becomes: `python instrument2.py config.json`
+
+![](https://github.com/msporna/TECO-code-coverage/blob/master/docs/screenshots/python/python_gif4.gif)
+
 5. you should get couple of '200's in the output console before it finishes
 6. check your project's files, should be appended by instrumentation code 
 7. your website's root folder should have instrument.js file and index.html should be referencing it
