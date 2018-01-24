@@ -10,7 +10,7 @@ self.REGEX_LIST=[
             r'function [\w]+\([\w,\s]*\)[\n]', 
             r'[\w]+.prototype.[\w]+[\s]*=[\s]*function[\s]*\(\)[\s]*{', 
             r'[\w]+.prototype.[\w]+[\s]*=[\s]*function[\s]*\([\w,\s]*\)[\s]*{',
-            r'[\w]+.[\w]+[\s]*=[\s]*function[\s]+\([\w\s,]*\)[\s]*{']
+            r'[\w]+.[\w]+[\s]*=[\s]*function[\s]+\([\w\s,]*\)[\s]*{'
             ]
 ```
 ![](https://github.com/msporna/TECO-code-coverage/blob/master/docs/screenshots/python/python_gif2.gif)
