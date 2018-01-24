@@ -7,6 +7,8 @@ self.REGEX_LIST=[
             ]
 ```
 
+![](https://github.com/msporna/TECO-code-coverage/blob/master/docs/screenshots/angular/angular_demo_gif2.gif)
+
 2. open src/config.json and update fields listed below:
 ```
 "indexPath": [path where compiled index of tested web application is]
