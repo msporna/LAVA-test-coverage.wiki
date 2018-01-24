@@ -60,5 +60,3 @@ run_api_windows.bat
 10. READ ONLY IF YOU SKIPPED STEP 8:manually copy instrument.js and teco_test_coverage folder to the dist folder created during compilation
 11. deploy dist 
 
-![](https://github.com/msporna/TECO-code-coverage/blob/master/docs/screenshots/angular/angular_deploy.gif)
-
