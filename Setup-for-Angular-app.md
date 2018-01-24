@@ -27,7 +27,7 @@ All paths must be absolute.
 
 ![](https://github.com/msporna/TECO-code-coverage/blob/master/docs/screenshots/angular/angular_demo_gif3.gif)
 
-Add all .ts sources to 'source_to_instrument' list for better coverage, her's how:
+Add all .ts sources to 'source_to_instrument' list for better coverage, here's how:
 ![](https://github.com/msporna/TECO-code-coverage/blob/master/docs/screenshots/angular/angular_add_source_file.gif)
 
 3. start TECO server from /dashboard by executing the following command manually:
