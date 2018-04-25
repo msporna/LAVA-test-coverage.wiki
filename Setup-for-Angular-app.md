@@ -1,65 +1,43 @@
-1. Open src/instrument2.py file and modify self.REGEX_LIST collection. Verified regex for (.ts) typescript files:
+This page lists steps required to make LAVA work with Angular project written in typescript.
+
+1.  . open src/config.json and update required fields:
 
 ```
-self.REGEX_LIST=[
-            r'[\w]+[\s]*\([\w\s:,]*\)[\s]*{',
-            r'[\w]+[\s]*\([\w\s,:?]*\)[\s]*:[\s]*[\w\<\>\[\]]+[\s]*{'
-            ]
-```
-
-![](https://github.com/msporna/TECO-code-coverage/blob/master/docs/screenshots/angular/angular_demo_gif2.gif)
-
-2. open src/config.json and update fields listed below:
-```
-"indexPath": [path where compiled index of tested web application is]
-"web_app_root": [path to web app root directory]
-"SOURCE_TO_INSTRUMENT": [comma separated paths to .ts source files you want to get coverage from; before compilation"]
-"SOURCE_ABSOLUTE_PATH": [path to the angular source folder]
-"INSTRUMENTER_INSTANTIATE_FILE": [path to the angular main file]
-"INJECT_MODE": [set this to 1]
+source_root_absolute_path: [absolute path to /src folder]
+web_routes_available: [list routes that can be visited by end user]
+angular_main_file_name: [usually main.ts / just a filename not the path]
+INJECT_MODE: "angular"
 ```
 
 All paths must be absolute.
+For config details go to config.json-explained page.
 
-![](https://github.com/msporna/TECO-code-coverage/blob/master/docs/screenshots/angular/paths_must_be_absolute.gif)
+2.  start LAVA server from /dashboard by executing the following command manually:
 
-**If you are working with example then copy contents of example's config.json into src/config.json.**
-
-![](https://github.com/msporna/TECO-code-coverage/blob/master/docs/screenshots/angular/angular_demo_gif3.gif)
-
-Add all .ts sources to 'source_to_instrument' list for better coverage, here's how:
-![](https://github.com/msporna/TECO-code-coverage/blob/master/docs/screenshots/angular/angular_add_source_file.gif)
-
-3. start TECO server from /dashboard by executing the following command manually:
 ```
 python instrument_server.py
 ```
+
 or if you are on Windows you can simply run:
+
 ```
 run_api_windows.bat
 ```
 
-![](https://github.com/msporna/TECO-code-coverage/blob/master/docs/screenshots/angular/angular_demo_gif4.gif)
+3.  go to /client folder and from your terminal run `python instrument_client.py` and pass config.json path as command line argument so the command becomes: `python instrument_client.py config.json`
 
-4.  go to /src and from your terminal run `python instrument2.py` and pass config.json path as command line argument so the command becomes: `python instrument2.py config.json`
+4.  the process of injecting probes will start
+5.  check your project's files, should be appended by instrumentation code
+6.  your app's source folder will have instrument.js file (and index.html will be referencing it-done automatically) and lava_code_coverage folder
+7.  add instrument.js script and lava_code_coverage module's folder to angular package to be sure those files are copied to dist during build process - here is how:
 
-![](https://github.com/msporna/TECO-code-coverage/blob/master/docs/screenshots/angular/angular_demo_gif5.gif)
-
-5. you should get couple of '200's in the output console before it finishes
-6. check your project's files, should be appended by instrumentation code 
-7. your app's source folder should have instrument.js (and index.html should be referencing it) file and teco_code_coverage folder
-8. add instrument.js script and teco_code_coverage module's folder into angular package to be sure those files are copied to dist during build process:
-* -there should be a file named '.angular-cli.json' in angular app's root 
+* -there should be a file named '.angular-cli.json' in angular app's root
 * -open it and find 'apps/assets' list in that json
-* -add 2 entries to the list: "teco_test_coverage","instrument.js"
+* -add 2 entries to the list: "lava_test_coverage","instrument.js"
 * -save the file
 
-![](https://github.com/msporna/TECO-code-coverage/blob/master/docs/screenshots/angular/angular_demo_gif6.gif)
+8.  compile .ts code
+9.  READ ONLY IF YOU SKIPPED STEP 7: manually copy instrument.js and lava_test_coverage folder to the dist folder created during compilation
+10. deploy dist to desired web server
 
-9. compile your .ts code by running `npm run build`
-10. READ ONLY IF YOU SKIPPED STEP 8:manually copy instrument.js and teco_test_coverage folder to the dist folder created during compilation
-11. deploy dist 
-
-
-related example: https://github.com/msporna/TECO-code-coverage/tree/master/examples/angular_demo
-
+related example: https://github.com/msporna/LAVA-test-coverage/tree/master/examples/angular_demo

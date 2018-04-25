@@ -1,0 +1,16 @@
+Test sessions can be created from dashboard or via rest api. Rest api approach is dedicated for people who want to automate the process.
+
+Here are a few notes about that.
+
+1. If you gather coverage by running automated tests, I reccomend you put a sleep statement for 3-4 seconds after each test. It doesn't look good but is required to make sure that all of the requests from probes triggered by the test going to the LAVA backend server are complete before the test ends.
+
+2. If you want to create new LAVA test session before test start or after each build, call rest api url: `[lava_url]/set_test_session_start` 
+
+        *Params:
+            **test session name 
+            **comma separated list of module ID's
+    Just remember that params need to be in json format.
+
+
+
+3. The same applies to finishing the session - call `[lava_url]/set_test_session_end` to finish the session. After that the final report is available from the LAVA dashboard. This endpoint does not require any params.

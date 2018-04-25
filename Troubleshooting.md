@@ -8,3 +8,7 @@ IF the instrumenting is not working and you are getting 'content-security-policy
 ## If you are getting coverage for simple webpage (without framework)
 
 no topics yet
+
+## If you are getting coverage for Unity game
+
+no topics yet
