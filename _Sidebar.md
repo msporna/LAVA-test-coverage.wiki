@@ -6,7 +6,7 @@
 4.  [Setup for Angular app](https://github.com/msporna/LAVA-test-coverage/wiki/Setup-for-Angular-app)
 5.  [Setup for simple website](https://github.com/msporna/LAVA-test-coverage/wiki/Setup-for-simple-web-app)
 6.  [Setup modules](https://github.com/msporna/LAVA-test-coverage/wiki/configure-modules)
-7.  [Create and End test session automatically](https://github.com/msporna/LAVA-test-coverage/wiki/create-and-end-test-session-automatically.md)
+7.  [Create and End test session automatically](https://github.com/msporna/LAVA-test-coverage/wiki/create-and-end-test-session-automatically)
 8.  [Getting the coverage](https://github.com/msporna/LAVA-test-coverage/wiki/Get-the-coverage)
 9.  [Coverage report explained](https://github.com/msporna/LAVA-test-coverage/wiki/Coverage--report-explained)
 10. [Config explained](https://github.com/msporna/LAVA-test-coverage/wiki/Config-json-explained)
