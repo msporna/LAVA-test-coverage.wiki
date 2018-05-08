@@ -28,4 +28,4 @@ run_api_windows.bat
 5.  check your project's source files, should be appended by instrumentation code
 6.  your game is now ready to be tested and coverage stats will be gathered.
 
-related example: https://github.com/msporna/LAVA-test-coverage/tree/master/examples/unity-demo
+related example: https://github.com/msporna/LAVA-test-coverage/tree/master/examples/unity_demo
