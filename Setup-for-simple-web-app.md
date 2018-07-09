@@ -1,4 +1,4 @@
-This page lists steps required to make LAVA work with so called simple web app - meaning web application without any framework,consisting only from html and javascript files.
+This page lists steps required to make LAVA work with so called simple web app - meaning web application without any framework,consisting only of html and javascript files.
 
 1.  open src/config.json and update required fields:
 
@@ -10,7 +10,7 @@ INJECT_MODE: "web"
 
 All paths must be absolute. For config details go to config.json-explained page.
 
-2.  start LAVA server from /dashboard by executing the following command manually:
+2.  start LAVA server from /server by executing the following command manually:
 
 ```
 python instrument_server.py
