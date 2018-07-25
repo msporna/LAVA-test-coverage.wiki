@@ -1,5 +1,6 @@
 This page lists steps required to make LAVA work with so called simple web app - meaning web application without any framework,consisting only of html and javascript files.
 
+0. Do the initial setup: https://github.com/msporna/LAVA-test-coverage/wiki/Initial-setup
 1.  open src/config.json and update required fields:
 
 ```
