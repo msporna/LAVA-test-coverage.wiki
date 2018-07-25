@@ -1,5 +1,6 @@
 This page lists steps required to make LAVA work with C# Unity games
 
+0. Do the initial setup: https://github.com/msporna/LAVA-test-coverage/wiki/Initial-setup
 1.  . open client/config.json and update required fields:
 
 ```
