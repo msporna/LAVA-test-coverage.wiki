@@ -3,10 +3,10 @@ Currently there are 3 examples throughly illustrating how the LAVA operates. Bot
 1.  Angular_demo
     `app: open source angular 5 app`
     `tests: selenium,junit,java`
-2.  Python_demo
-    `app: simple website consisting of html and javascript files`
+2.  Web_demo
+    `app: simple web app consisting of html and javascript files`
     `tests: selenium,robot framework,python`
 3.  Unity demo
-    `app: open source point and click unity game`
+    `app: open source webGL game called 'Lava Simulator' where user is take through Lava Test Coverage deployment steps`
 
 All of them contain guide.md file describing how to run and see the tool in action.
