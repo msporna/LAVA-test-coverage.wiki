@@ -18,7 +18,6 @@ Make sure you completed all of the LAVA setup steps prior to attempting to get t
 7.  run your automated tests or test manually
 8.  coverage is being gathered as interaction with software injected with probes is made
 
-- NOTE: it's been noticed that sometimes, when large amount of stats is stacked up, a quite long queue is created and stats can be coming into backend server even few minutes after the testing is over. Please keep it in mind and if you notice in the server logs that stats are still being processed, wait a while before closing the test session and application that is still broadcasting the stats. It is an issue that needs to be resolved.
 
 
 9.  stop the session. This can also be done directly via rest api if you want to automate it.
