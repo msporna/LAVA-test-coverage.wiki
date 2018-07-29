@@ -22,11 +22,12 @@ or if you are on Windows you can simply run:
 ```
 run_api_windows.bat
 ```
+3.  copy LavaTestCoverage folder from LAVA project root/UnityPlugin into your project/Assets/Plugins
+4.  go to /client folder and from your terminal run `python instrument_client.py` and pass config.json path as command line argument so the command becomes: `python instrument_client.py config.json`
 
-3.  go to /client folder and from your terminal run `python instrument_client.py` and pass config.json path as command line argument so the command becomes: `python instrument_client.py config.json`
-
-4.  the process of injecting probes will start
-5.  check your project's source files, should be appended by instrumentation code
-6.  your game is now ready to be tested and coverage stats will be gathered.
+5.  the process of injecting probes will start
+6.  check your project's source files, should be appended by instrumentation code
+8.  there is a LavaTestCoverageGameObject located in Plugins/LavaTestCoverage/LavaHelper/ - Add it to each scene you are testing.
+9.  your game is now ready to be tested and coverage stats will be gathered.
 
 related example: https://github.com/msporna/LAVA-test-coverage/tree/master/examples/unity_demo
