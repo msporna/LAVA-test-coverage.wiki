@@ -30,4 +30,4 @@ run_api_windows.bat
 6.  your website's root folder will now have instrument.js file and index.html will be referencing it (done automatically)
 7.  serve the website on a web server you like - it's ready for testing
 
-related example:https://github.com/msporna/LAVA-test-coverage/tree/master/examples/python_demo
+related example:https://github.com/msporna/LAVA-test-coverage/tree/master/examples/web_demo
