@@ -6,15 +6,15 @@ Modules are containers for source files detected and uploaded automatically by i
 Human readable module names are more user friendly when viewing test report than looking at source files (but those are also in the report). Besides, you can gather coverage only for specific modules and skip others.
 
 <h4>Example</h4>
--you want to test Settings page
--you get a bunch of source files from instrument_client
--create module named Settings
--assign related source files to that module
--start new session and select Settings module only
--do your testing
--LAVA tool gathers test coverage only for sources related to selected modules, skips other files
--finish testing
--you know how much of Settings your testing covered
+* you want to test Settings page
+* you get a bunch of source files from instrument_client
+* create module named Settings
+* assign related source files to that module
+* start new session and select Settings module only
+* go your testing
+* LAVA tool gathers test coverage only for sources related to selected modules, skips other files
+* finish testing
+* fou know how much of Settings your testing covered
 
 <h3>Configure Modules</h3>
 
