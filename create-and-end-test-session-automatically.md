@@ -10,7 +10,7 @@ Here are a few notes about that.
             **test session name 
             **comma separated list of module ID's
     Just remember that params need to be in json format.
-
+*if modules are not specified then all active modules will be assigned to the session
 
 
 3. The same applies to finishing the session - call `[lava_url]/set_test_session_end` to finish the session. After that the final report is available from the LAVA dashboard. This endpoint does not require any params.
