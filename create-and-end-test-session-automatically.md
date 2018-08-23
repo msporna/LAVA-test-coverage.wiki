@@ -7,8 +7,8 @@ Here are a few notes about that.
 2. If you want to create new LAVA test session before test start or after each build, call rest api url: `[lava_url]/set_test_session_start` 
 
         *Params:
-            **test session name 
-            **comma separated list of module ID's
+            **test_session_name 
+            **test_session_modules -comma separated list of module ID's
     Just remember that params need to be in json format.
 *if modules are not specified then all active modules will be assigned to the session
 
