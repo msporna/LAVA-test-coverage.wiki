@@ -8,7 +8,7 @@ Here are a few notes about that.
 
         *Params:
             **test_session_name 
-            **test_session_modules -comma separated list of module ID's
+            **test_session_modules -comma separated list of module ID's (get them from db)
     Just remember that params need to be in json format.
 *if modules are not specified then all active modules will be assigned to the session
 
