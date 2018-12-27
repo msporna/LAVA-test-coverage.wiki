@@ -4,3 +4,4 @@
 3.  Install prettier [https://prettier.io/docs/en/install.html] and add it to system path (if you are going to gather coverage from javascript/typescript)
 4.  install AStyle [http://astyle.sourceforge.net
     ] and add it to system path (if you are going to gather coverage from Unity games)
+5. clone the repository (master branch)
