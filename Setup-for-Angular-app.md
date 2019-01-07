@@ -1,4 +1,4 @@
-**ANGULAR IS NO LONGER SUPPORTED SINCE VERSION 3 **
+** ANGULAR IS NO LONGER SUPPORTED SINCE VERSION 3 **
 
 This page lists steps required to make LAVA work with Angular project written in typescript.
 
