@@ -7,8 +7,8 @@ Make sure you completed all of the LAVA setup steps prior to attempting to get t
 1.  setup your project by detecting sources and injecting probes into it. The setup differs slightly for various project types:
 
 - [Unity game](https://github.com/msporna/LAVA-test-coverage/wiki/Setup-for-Unity-game)
-- [Angular](https://github.com/msporna/LAVA-test-coverage/wiki/Setup-for-Angular-app)
-- [Web app](https://github.com/msporna/LAVA-test-coverage/wiki/Setup-for-web-app)
+- [Android](https://github.com/msporna/LAVA-test-coverage/wiki/Setup-for-Android-app)
+- [javascript](https://github.com/msporna/LAVA-test-coverage/wiki/Setup-for-web-app)
 
 2.  go to localhost:5000/dashboard
 3.  there is a list of coverage sessions, if any created before, if not , the list will be empty for now
