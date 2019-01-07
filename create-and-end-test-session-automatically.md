@@ -17,3 +17,5 @@ Here are a few notes about that.
 
 
 3. The same applies to finishing the session - call `[lava_url]/set_test_session_end` to finish the session. After that the final report is available from the LAVA dashboard. This endpoint does not require any params.
+
+NOTE: there is a 'BUFFER_TIME_BEFORE_CLOSING_SESSION_SECONDS' value in the config table of db. It is by default set to 10 seconds. Test session can be ended only if no statistics came to LAVA server for minimum of this amount of time (10 seconds by default). Otherwise http 400 error code along with a message will be returned. If that happens, wait few seconds and retry - remember to handle this in your code calling this endpoint. You can also disable it or modify to other seconds value directly in db (config table).
