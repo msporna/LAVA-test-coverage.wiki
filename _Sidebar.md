@@ -4,7 +4,7 @@
 2.  [Initial setup](https://github.com/msporna/LAVA-test-coverage/wiki/Initial-setup)
 3.  [Setup for Unity game](https://github.com/msporna/LAVA-test-coverage/wiki/Setup-for-Unity-game)
 4.  [Setup for Android app](https://github.com/msporna/LAVA-test-coverage/wiki/Setup-for-Android-app)
-5.  [Setup for web app](https://github.com/msporna/LAVA-test-coverage/wiki/Setup-for-web-app)
+5.  [Setup for javascript](https://github.com/msporna/LAVA-test-coverage/wiki/Setup-for-web-app)
 6.  [Setup for Angular app](https://github.com/msporna/LAVA-test-coverage/wiki/Setup-for-Angular-app)
 7.  [GETTING THE COVERAGE](https://github.com/msporna/LAVA-test-coverage/wiki/Get-the-coverage)
 8.  [Getting coverage for build (multiple coverage sessions consolidated](https://github.com/msporna/LAVA-test-coverage/wiki/Getting-coverage-for-build-(multiple-coverage-sessions-consolidated))
