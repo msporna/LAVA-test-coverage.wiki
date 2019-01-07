@@ -6,7 +6,8 @@ There is a Build Summary located on the dashboard presenting stats for the lates
 - build number - build number for which coverage is shown. It is the latest by default but can be switched. 
 - related tag - tag owning the build. Each build has a parent tag and builds are unique within tags.
 
-![](https://github.com/msporna/LAVA-test-coverage/blob/master/docs/screenshots/readme/dash1.PNG)
+![](https://github.com/msporna/LAVA-test-coverage/blob/master/docs/screenshots/readme/build_summary1.PNG)
+![](https://github.com/msporna/LAVA-test-coverage/blob/master/docs/screenshots/readme/build_summary2.PNG)
 
 A report can be generated for specific build by either of those:
 - using a 'Generate Report' link next to build number 
