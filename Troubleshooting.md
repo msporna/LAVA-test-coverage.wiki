@@ -1,18 +1,18 @@
-## If you are getting coverage for Android app
+# If you are getting coverage for Android app
 
 no topics yet
 
-## If you are getting coverage for simple webpage (without framework)
+# If you are getting coverage for simple webpage (without framework)
 
 no topics yet
 
-## If you are getting coverage for Unity game
+# If you are getting coverage for Unity game
 
 no topics yet
 
-## Problems with ending test session
+# Problems with ending test session
 
-# getting error (400) with message:
+## getting error (400) with message:
 
 ![](https://github.com/msporna/LAVA-test-coverage/blob/master/docs/screenshots/readme/cannotCloseSession.PNG)
 
