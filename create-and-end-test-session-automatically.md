@@ -4,11 +4,14 @@ Here are a few notes about that.
 
 1. If you gather coverage by running automated tests, I reccomend you put a sleep statement for 3-4 seconds after each test. It doesn't look good but is required to make sure that all of the requests from probes triggered by the test going to the LAVA backend server are complete before the test ends.
 
-2. If you want to create new LAVA test session before test start or after each build, call rest api url: `[lava_url]/set_test_session_start` 
+2. If you want to create new LAVA test session before test start or after each build, call rest api url with post request: `[lava_url]/set_test_session_start` 
 
         *Params:
             **test_session_name 
             **test_session_modules -comma separated list of module ID's (get them from db)
+            **test_session_build - string, build number
+            **test_session_owner_id - string,id of user owner of the session (get id from the users table from db)
+            **test_session_tag_id - string,tag id related to this session (get id from the tags table from db)
     Just remember that params need to be in json format.
 *if modules are not specified then all active modules will be assigned to the session
 
