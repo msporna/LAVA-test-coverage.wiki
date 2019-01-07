@@ -9,3 +9,4 @@ Currently there are 3 examples throughly illustrating how the LAVA operates. Bot
     `app: open source webGL game called 'Lava Simulator' where user is taken through Lava Test Coverage deployment steps`
 
 All of them contain guide.md file describing how to run and see the tool in action.
+Examples are in the /examples folder.
