@@ -1,9 +1,6 @@
-## If you are getting coverage for angular app
+## If you are getting coverage for Android app
 
-1. I'm getting 'content-security-policy' errors in developer console of my browser and instrumenting is not working
-
-IF the instrumenting is not working and you are getting 'content-security-policy' errors, you've got too restrictive content security policy. The tag 'meta http-equiv="Content-Security-Policy' sits in index.html. For test automation&code coverage measurements you can remove this tag from index.html or update it to something less restrictive. 
-
+no topics yet
 
 ## If you are getting coverage for simple webpage (without framework)
 
@@ -12,3 +9,11 @@ no topics yet
 ## If you are getting coverage for Unity game
 
 no topics yet
+
+## Problems with ending test session
+
+# getting error (400) with message:
+
+![](https://github.com/msporna/LAVA-test-coverage/blob/master/docs/screenshots/readme/cannotCloseSession.PNG)
+
+there is a 'BUFFER_TIME_BEFORE_CLOSING_SESSION_SECONDS' value in the config table of db. It is by default set to 10 seconds. Test session can be ended only if no statistics came to LAVA server for minimum of this amount of time (10 seconds by default). Otherwise http 400 error code along with a message will be returned. If that happens, wait few seconds and retry - remember to handle this in your code calling this endpoint. You can also disable it or modify to other seconds value directly in db (config table).
