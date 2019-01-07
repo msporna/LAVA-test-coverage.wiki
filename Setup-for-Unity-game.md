@@ -22,7 +22,7 @@ or if you are on Windows you can simply run:
 ```
 run_api_windows.bat
 ```
-3.  copy LavaTestCoverage folder from LAVA project root/UnityPlugin into your project/Assets/Plugins
+3.  copy LavaTestCoverage folder from LAVA project root/helpers/unity_plugin into your project/Assets/Plugins
 4.  go to /client folder and from your terminal run `python instrument_client.py` and pass config.json path as command line argument so the command becomes: `python instrument_client.py config.json`
 
 5.  the process of injecting probes will start
