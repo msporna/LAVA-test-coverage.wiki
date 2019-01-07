@@ -1,3 +1,5 @@
+**ANGULAR IS NO LONGER SUPPORTED SINCE VERSION 3 **
+
 This page lists steps required to make LAVA work with Angular project written in typescript.
 
 0. Do the initial setup: https://github.com/msporna/LAVA-test-coverage/wiki/Initial-setup
