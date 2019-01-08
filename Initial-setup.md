@@ -3,7 +3,7 @@
 3.  Install the requirements by running
     `pip install -r requirements.txt`
 4. Install one of the following (or both):
-    - 'prettier' [https://prettier.io/docs/en/install.html] and add it to system path (if you are going to gather coverage for javascript)
+    - 'prettier' [https://prettier.io/docs/en/install.html] and add it to system path (if you are going to gather coverage for **javascript**)
     - 'AStyle' [http://astyle.sourceforge.net
     ] and add it to system path (if you are going to gather coverage for **c#** Unity games  or **java** Android apps)
 
