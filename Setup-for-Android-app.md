@@ -16,7 +16,7 @@ INJECT_MODE: "android"
 All paths must be absolute.
 For config details go to config.json-explained page.
 
-3.  start LAVA server from /dashboard by executing the following command manually:
+3.  start LAVA server from /server folder by executing the following command manually:
 
 ```
 python instrument_server.py
