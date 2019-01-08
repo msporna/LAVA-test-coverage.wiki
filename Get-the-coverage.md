@@ -19,7 +19,7 @@ Make sure you completed all of the LAVA setup steps prior to attempting to get t
 8.  start a new test session:
       - click on 'Start new' button located on dashboard
       - you'll see popup:
-![](https://github.com/msporna/LAVA-test-coverage/blob/master/docs/images/userSettings.PNG)
+![](https://github.com/msporna/LAVA-test-coverage/blob/master/docs/images/work_5.jpg)
       - fill all of the fields
          -- name of the session must be unique
          -- type in build number, must be integer build numbers are unique within tag but not across different tags. You can have one instance of let's say build [1] in tag [A] but you can have build [1] also in tag [B]. 
