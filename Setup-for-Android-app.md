@@ -31,6 +31,6 @@ run_api_windows.bat
 
 5.  the process of injecting probes will start
 6.  check your project's source files, should be appended by instrumentation code
-7. your Android project is ready for getting the coverage
+7. your Android project is ready for getting the coverage - don't forget to build your app (it will be built along with injected probes code lines) 
 
 related example: https://github.com/msporna/LAVA-test-coverage/tree/master/examples/android_demo
