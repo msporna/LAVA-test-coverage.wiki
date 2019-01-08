@@ -2,8 +2,9 @@
 2.  Clone or download the repository (master branch)
 3.  Install the requirements by running
     `pip install -r requirements.txt`
-4.  Install prettier [https://prettier.io/docs/en/install.html] and add it to system path (if you are going to gather coverage for javascript)
-5.  install AStyle [http://astyle.sourceforge.net
-    ] and add it to system path (if you are going to gather coverage for c# Unity games  or java Android apps)
+4. Install one of the following (or both):
+    - 'prettier' [https://prettier.io/docs/en/install.html] and add it to system path (if you are going to gather coverage for javascript)
+    - 'AStyle' [http://astyle.sourceforge.net
+    ] and add it to system path (if you are going to gather coverage for **c#** Unity games  or **java** Android apps)
 
 next steps: [getting the coverage](https://github.com/msporna/LAVA-test-coverage/wiki/Get-the-coverage)
