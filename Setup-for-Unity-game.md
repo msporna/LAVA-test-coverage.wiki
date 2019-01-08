@@ -11,7 +11,7 @@ INJECT_MODE: "unity"
 All paths must be absolute.
 For config details go to config.json-explained page.
 
-2.  start LAVA server from /dashboard by executing the following command manually:
+2.  start LAVA server from /server folder by executing the following command manually:
 
 ```
 python instrument_server.py
@@ -22,7 +22,7 @@ or if you are on Windows you can simply run:
 ```
 run_api_windows.bat
 ```
-3.  copy LavaTestCoverage folder from LAVA project root/helpers/unity_plugin into your project/Assets/Plugins
+3.  copy LavaTestCoverage folder from LAVA project_root/helpers/unity_plugin into your project/Assets/Plugins
 4.  go to /client folder and from your terminal run `python instrument_client.py` and pass config.json path as command line argument so the command becomes: `python instrument_client.py config.json`
 
 5.  the process of injecting probes will start
