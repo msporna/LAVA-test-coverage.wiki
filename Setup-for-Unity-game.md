@@ -28,6 +28,6 @@ run_api_windows.bat
 5.  the process of injecting probes will start
 6.  check your project's source files, should be appended by instrumentation code
 8.  there is a LavaTestCoverageGameObject located in Plugins/LavaTestCoverage/LavaHelper/ - Add it to each scene you are testing.
-9.  your game is now ready to be tested and coverage stats will be gathered.
+9.  your game is now ready to be tested and coverage stats will be gathered - don't forget to build your game (it will be built along with injected probes code lines) 
 
 related example: https://github.com/msporna/LAVA-test-coverage/tree/master/examples/unity_demo
