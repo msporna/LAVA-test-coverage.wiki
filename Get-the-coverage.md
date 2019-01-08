@@ -10,7 +10,7 @@ Make sure you completed all of the LAVA setup steps prior to attempting to get t
 - [Android](https://github.com/msporna/LAVA-test-coverage/wiki/Setup-for-Android-app)
 - [javascript](https://github.com/msporna/LAVA-test-coverage/wiki/Setup-for-web-app)
 
-2.  go to localhost:5000/dashboard
+2.  go to localhost:5000/dashboard (port 5000 is default port, can be changed via settings-look for settings page in this wiki to see how. LAVA should be running at this step already (if you didn't skip step1) but if it's not: do 'python instrument_server.py' from repo_root/server)
 3.  there is a list of coverage sessions, if any created before, if not , the list will be empty for now
 4.  note that currently you can have only 1 active session at the time
 5.  [Setup modules (required)](https://github.com/msporna/LAVA-test-coverage/wiki/configure-modules)
