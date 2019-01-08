@@ -14,12 +14,20 @@ Make sure you completed all of the LAVA setup steps prior to attempting to get t
 3.  there is a list of coverage sessions, if any created before, if not , the list will be empty for now
 4.  note that currently you can have only 1 active session at the time
 5.  [Setup modules (required)](https://github.com/msporna/LAVA-test-coverage/wiki/configure-modules)
-6.  start a new test session by creating one and choosing modules. This can also be done directly via rest api from CI tool or directly from automated tests. To start a test session you need at least 1 module.
-7.  run your automated tests or test manually
-8.  coverage is being gathered as interaction with software injected with probes is made
-
-
-
-9.  stop the session. This can also be done directly via rest api if you want to automate it.
-10. click on a test session to view [coverage report](https://github.com/msporna/LAVA-test-coverage/wiki/Coverage--report-explained)
-9.  enjoy the coverage report.
+6.  [Setup desired tags](https://github.com/msporna/LAVA-test-coverage/wiki/Managing-tags)
+7.  [Setup users](https://github.com/msporna/LAVA-test-coverage/wiki/Managing-users)
+8.  start a new test session:
+      - click on 'Start new' button located on dashboard
+      - you'll see popup:
+![](https://github.com/msporna/LAVA-test-coverage/blob/master/docs/images/userSettings.PNG)
+      - fill all of the fields
+         -- name of the session must be unique
+         -- type in build number, must be integer build numbers are unique within tag but not across different tags. You can have one instance of let's say build [1] in tag [A] but you can have build [1] also in tag [B]. 
+         -- select tag, for example release name. Tag is like a parent for build numbers.
+         -- select owner of the session
+      - choose at least one module - test coverage will be gathered only for source files related to the selected modules. For example, if you have settings and feature1 in tested app and select only settings module then code related to feature1 triggered by your tests will not be shown on the report. Only one related to settings. You'll get the coverage for it and will know more or less how much of settings your tests covered. You can also select all modules.
+9.  run your automated tests or test manually
+10.  coverage is being gathered as interaction with software injected with probes is made
+11.  stop the session. This can also be done directly via rest api if you want to automate it (see [integration with ci](https://github.com/msporna/LAVA-test-coverage/wiki/create-and-end-test-session-automatically). 
+12. click on a test session to view [coverage report](https://github.com/msporna/LAVA-test-coverage/wiki/Coverage--report-explained)
+13.  enjoy the coverage report.
