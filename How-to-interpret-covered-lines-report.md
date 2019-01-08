@@ -3,6 +3,6 @@ Coverage report contains list of source files and code lines that were triggered
 ![](https://github.com/msporna/LAVA-test-coverage/blob/master/docs/images/covered_lineExample.PNG)
 
 breakdown from the top:
-lines executed: 314,315,316
-lines missed: 317,318
+lines executed: 314,315,316,317
+lines missed: 318
 lines executed: 319,320
