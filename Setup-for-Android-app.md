@@ -1,6 +1,6 @@
 This page lists steps required to make LAVA work with Android (Java).
 
-0. Do the initial setup: https://github.com/msporna/LAVA-test-coverage/wiki/Initial-setup
+0. Do the initial setup: https://github.com/msporna/LAVA-test-coverage/wiki/Initial-setup or skip if done already
 1.  copy 'lava' folder from LAVA project root/helpers/android_helper into your project's src
     - open 'LavaCoverageHelper.java' and:
         - replace [YOUR PACKAGE NAME HERE] with your package name
