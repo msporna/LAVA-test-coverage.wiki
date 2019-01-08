@@ -21,10 +21,10 @@ Make sure you completed all of the LAVA setup steps prior to attempting to get t
       - you'll see popup:
 ![](https://github.com/msporna/LAVA-test-coverage/blob/master/docs/images/work_5.jpg)
       - fill all of the fields
-         -- name of the session must be unique
-         -- type in build number, must be integer build numbers are unique within tag but not across different tags. You can have one instance of let's say build [1] in tag [A] but you can have build [1] also in tag [B]. 
-         -- select tag, for example release name. Tag is like a parent for build numbers.
-         -- select owner of the session
+         - name of the session must be unique
+         - type in build number, must be integer build numbers are unique within tag but not across different tags. You can have one instance of let's say build [1] in tag [A] but you can have build [1] also in tag [B]. 
+         - select tag, for example release name. Tag is like a parent for build numbers.
+         - select owner of the session
       - choose at least one module - test coverage will be gathered only for source files related to the selected modules. For example, if you have settings and feature1 in tested app and select only settings module then code related to feature1 triggered by your tests will not be shown on the report. Only one related to settings. You'll get the coverage for it and will know more or less how much of settings your tests covered. You can also select all modules.
 9.  run your automated tests or test manually
 10.  coverage is being gathered as interaction with software injected with probes is made
