@@ -20,4 +20,5 @@
 18. [Settings](https://github.com/msporna/LAVA-test-coverage/wiki/Settings)
 19. [Send custom values along with line statistics](https://github.com/msporna/LAVA-test-coverage/wiki/Send-custom-value-along-with-line-statistics)
 20. [Examples](https://github.com/msporna/LAVA-test-coverage/wiki/Examples)
-21. [Troubleshooting](https://github.com/msporna/LAVA-test-coverage/wiki/Troubleshooting)
+21. [Extended-CI-use-case](Extended-CI-use-case)
+22. [Troubleshooting](https://github.com/msporna/LAVA-test-coverage/wiki/Troubleshooting)
