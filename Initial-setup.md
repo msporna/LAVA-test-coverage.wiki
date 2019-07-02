@@ -1,5 +1,5 @@
 1.  Install Python 3.7 [supported since version 3.1]
-2.  Clone or download the repository (master branch)
+2.  Clone (master) or download latest release of the project from https://github.com/msporna/LAVA-test-coverage/releases
     - install project's requirements by running (from repo root): pip install -r requirements.txt (https://pip.pypa.io/en/stable/user_guide/#requirements-files)
 3. Install one of the following (or both):
     - 'prettier' [https://prettier.io/docs/en/install.html] and add it to system path (if you are going to gather coverage for **javascript**)
